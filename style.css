@@ -1,0 +1,28 @@
+:root{--ink:#14202e;--muted:#4a5868;--bg:#f6f4ef;--card:#fff;--brand:#0f5b4a;--brand2:#e8f2ee;--line:#dcd8cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid var(--line);background:var(--bg)}
+.bar{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:600;letter-spacing:-.01em}.logo b{color:var(--brand)}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:14px 22px;border-radius:8px;font-weight:600}
+.btn.small{padding:8px 14px;font-size:15px}.btn.off{background:#8a948f;cursor:default}
+.hero{padding:72px 20px 48px}
+.kicker{color:var(--brand);font-weight:600;text-transform:uppercase;font-size:14px;letter-spacing:.06em}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.1;letter-spacing:-.02em;max-width:22ch;margin:.2em 0 .5em}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:19px;color:var(--muted);max-width:62ch}
+.cta{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.note{color:var(--muted);font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding-bottom:48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted)}
+.honest{background:var(--brand2);border-radius:12px;padding:28px 28px 16px;margin-bottom:48px}
+.honest h2,.plan h2{margin-top:0}.honest li{margin-bottom:8px}
+.plan{padding-bottom:56px}
+.price{background:var(--card);border:2px solid var(--brand);border-radius:12px;padding:28px;max-width:520px}
+.big{font-size:42px;font-weight:700;margin:0}.big span{font-size:17px;font-weight:400;color:var(--muted)}
+.price li{margin-bottom:6px}
+.foot{border-top:1px solid var(--line);padding:24px 20px 40px;color:var(--muted);font-size:15px}
+.foot a,.legal a{color:var(--brand)}
+.legal{max-width:760px;padding:40px 20px 60px}.legal h2{font-size:20px;margin-top:32px}

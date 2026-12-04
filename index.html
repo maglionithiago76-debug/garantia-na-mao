@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garantia na Mão · contratos públicos que exigem seguro-garantia</title>
+<meta name="description" content="Toda segunda, a lista dos contratos públicos assinados no seu estado que exigem garantia contratual, com a prova no PNCP. Para corretores de seguro-garantia.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <span class="logo">Garantia <b>na Mão</b></span>
+    <a class="btn small" data-wa href="#plano">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap">
+  <p class="kicker">Para corretores de seguro-garantia</p>
+  <h1>Toda segunda, quem acabou de assinar contrato público que <em>exige garantia</em> no seu estado.</h1>
+  <p class="lead">A gente lê o contrato e o edital publicados no PNCP, acha a cláusula de garantia e te entrega a lista
+    com o %, o valor estimado da garantia, a empresa vencedora e o contato público dela. Cada linha com o link da prova.</p>
+  <div class="cta">
+    <a class="btn" href="#plano">Testar 7 dias grátis</a>
+    <span class="note">R$ 297 por mês por estado. Cancela quando quiser.</span>
+  </div>
+</section>
+
+<section class="wrap grid3">
+  <div class="card">
+    <h3>1. Contrato assinado</h3>
+    <p>Todo dia a gente baixa os contratos novos do Portal Nacional de Contratações Públicas (PNCP), de prefeituras,
+      estados e órgãos federais.</p>
+  </div>
+  <div class="card">
+    <h3>2. Cláusula lida</h3>
+    <p>O PNCP não tem um campo "garantia". Um robô (usamos IA no trabalho) lê o texto do contrato e do edital e separa
+      os que exigem garantia contratual (Lei 14.133, art. 96), com o % quando está escrito.</p>
+  </div>
+  <div class="card">
+    <h3>3. Lista na segunda</h3>
+    <p>Você recebe no WhatsApp a planilha do seu estado: assinado em, empresa, CNPJ, contato do CNPJ, órgão, objeto,
+      valor, % da garantia, prazo e o trecho do documento.</p>
+  </div>
+</section>
+
+<section class="wrap honest">
+  <h2>O que a lista é, e o que ela não é</h2>
+  <ul>
+    <li><b>É</b> informação pública organizada: contratos que exigem garantia, com a prova de onde saiu.</li>
+    <li><b>Não é</b> promessa de venda. A empresa pode já ter apólice ou outro corretor; o documento mostra o prazo
+      quando ele está escrito.</li>
+    <li>Quando a cláusula existe mas o % não pôde ser lido, a linha vai numa aba separada, "Conferir", para você abrir o documento.</li>
+    <li>Só dados de empresas (CNPJ). MEI e empresário individual vão sem contato.</li>
+  </ul>
+</section>
+
+<section class="wrap plan" id="plano">
+  <h2>Plano</h2>
+  <div class="price">
+    <p class="big">R$ 297<span>/mês por estado</span></p>
+    <ul>
+      <li>Lista toda segunda no WhatsApp, em planilha</li>
+      <li>Contratos da semana com garantia exigida no estado escolhido</li>
+      <li>7 primeiros dias grátis no cartão (Mercado Pago). Cancelando antes do 8º dia, nada é cobrado</li>
+      <li>Quer mais estados? Uma assinatura por estado</li>
+    </ul>
+    <a class="btn" id="plan-btn" href="#">Começar os 7 dias grátis</a>
+    <p class="note">Depois de assinar, chama a gente no WhatsApp e diz o estado.</p>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot">
+  <p>Garantia na Mão · dados do PNCP (pncp.gov.br) e da Receita Federal (dados abertos de CNPJ).</p>
+  <p><a href="termos.html">Termos, cancelamento e privacidade</a> · Este site não usa cookies nem rastreamento.</p>
+</footer>
+<script src="config.js"></script>
+<script>
+  (function () {
+    var g = window.GM || {};
+    var plan = document.getElementById("plan-btn");
+    if (g.plano) plan.href = g.plano;
+    document.querySelectorAll("[data-wa]").forEach(function (a) {
+      if (g.whatsapp) { a.href = "https://wa.me/" + g.whatsapp + "?text=" + encodeURIComponent("Oi! Vim pelo site do Garantia na Mão."); }
+      else { a.textContent = "WhatsApp em breve"; a.removeAttribute("href"); a.classList.add("off"); }
+    });
+  })();
+</script>
+</body>
+</html>
