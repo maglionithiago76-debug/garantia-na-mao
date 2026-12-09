@@ -26,3 +26,8 @@ h1 em{font-style:normal;color:var(--brand)}
 .foot{border-top:1px solid var(--line);padding:24px 20px 40px;color:var(--muted);font-size:15px}
 .foot a,.legal a{color:var(--brand)}
 .legal{max-width:760px;padding:40px 20px 60px}.legal h2{font-size:20px;margin-top:32px}
+.scroll{overflow-x:auto;margin:16px 0 8px}
+.rows{border-collapse:collapse;width:100%;background:var(--card);font-size:15px;min-width:560px}
+.rows th,.rows td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.rows th{background:var(--brand2);font-weight:600}.rows td.num{text-align:right;white-space:nowrap}
+.rows a,.logo{color:var(--brand)}.logo{text-decoration:none;color:var(--ink)}
