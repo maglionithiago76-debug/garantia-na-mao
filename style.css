@@ -31,3 +31,12 @@ h1 em{font-style:normal;color:var(--brand)}
 .rows th,.rows td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
 .rows th{background:var(--brand2);font-weight:600}.rows td.num{text-align:right;white-space:nowrap}
 .rows a,.logo{color:var(--brand)}.logo{text-decoration:none;color:var(--ink)}
+/* public state pages (src/pages.py): on a phone the top rows become cards and the bulletin fits without side scroll */
+@media (max-width:600px){
+.rows.compact{min-width:0;font-size:13px}.rows.compact th,.rows.compact td{padding:8px 4px}
+.rows.cards{min-width:0}.rows.cards thead{display:none}
+.rows.cards tr{display:block;border-bottom:1px solid var(--line);padding:6px 0}
+.rows.cards td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 12px;text-align:right}
+.rows.cards td.num{text-align:right}
+.rows.cards td::before{content:attr(data-l);font-weight:600;text-align:left;flex:none}
+}
