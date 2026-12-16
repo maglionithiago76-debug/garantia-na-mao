@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maglionithiago76-debug.github.io/garantia-na-mao/sitemap.xml
