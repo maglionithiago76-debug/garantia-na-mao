@@ -23,7 +23,7 @@
     com o %, o valor estimado da garantia, a empresa vencedora e o contato público dela. Cada linha com o link da prova.</p>
   <div class="cta">
     <a class="btn" href="#plano">Testar 7 dias grátis</a>
-    <span class="note">R$ 297 por mês por estado. Cancela quando quiser.</span>
+    <span class="note">R$ 297 por mês por estado, ou R$ 997 o Brasil todo. Cancela quando quiser.</span>
   </div>
 </section>
 
@@ -57,24 +57,37 @@
 </section>
 
 <section class="wrap plan" id="plano">
-  <h2>Plano</h2>
+  <h2>Planos</h2>
+  <div class="plans">
   <div class="price">
     <p class="big">R$ 297<span>/mês por estado</span></p>
     <ul>
       <li>Lista toda segunda no WhatsApp, em planilha</li>
       <li>Contratos da semana com garantia exigida no estado escolhido</li>
       <li>7 primeiros dias grátis no cartão (Mercado Pago). Cancelando antes do 8º dia, nada é cobrado</li>
-      <li>Quer mais estados? Uma assinatura por estado</li>
+      <li>Quer 2 ou 3 estados? Uma assinatura por estado</li>
     </ul>
     <a class="btn" id="plan-btn" href="#">Começar os 7 dias grátis</a>
     <p class="note">Depois de assinar, chama a gente no WhatsApp e diz o estado.</p>
+  </div>
+  <div class="price alt">
+    <p class="big">R$ 997<span>/mês, Brasil todo</span></p>
+    <ul>
+      <li>Uma planilha só, toda segunda, com os contratos dos 27 estados</li>
+      <li>Os maiores valores de garantia primeiro, com filtro por estado</li>
+      <li>7 primeiros dias grátis no cartão (Mercado Pago). Cancelando antes do 8º dia, nada é cobrado</li>
+      <li>Já assina 1 estado? Ao assinar o Brasil, a gente cancela o plano antigo</li>
+    </ul>
+    <a class="btn" id="plan-br-btn" href="#">Começar os 7 dias com o Brasil</a>
+    <p class="note">Depois de assinar, chama a gente no WhatsApp e avisa que é o plano Brasil.</p>
+  </div>
   </div>
 </section>
 </main>
 
 <footer class="wrap foot">
   <p>Garantia na Mão · dados do PNCP (pncp.gov.br) e da Receita Federal (dados abertos de CNPJ).</p>
-  <p><a href="termos.html">Termos, cancelamento e privacidade</a> · Este site não usa cookies nem rastreamento.</p>
+  <p><a href="boletim.html">Boletim da semana, por estado</a> · <a href="termos.html">Termos, cancelamento e privacidade</a> · Este site não usa cookies nem rastreamento.</p>
 </footer>
 <script src="config.js"></script>
 <script>
@@ -82,6 +95,7 @@
     var g = window.GM || {};
     var plan = document.getElementById("plan-btn");
     if (g.plano) plan.href = g.plano;
+    if (g.planoBrasil) document.getElementById("plan-br-btn").href = g.planoBrasil;
     document.querySelectorAll("[data-wa]").forEach(function (a) {
       if (g.whatsapp) { a.href = "https://wa.me/" + g.whatsapp + "?text=" + encodeURIComponent("Oi! Vim pelo site do Garantia na Mão."); }
       else { a.textContent = "WhatsApp em breve"; a.removeAttribute("href"); a.classList.add("off"); }
